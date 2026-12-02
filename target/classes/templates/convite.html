@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+<link rel="icon" type="image/svg+xml" href="/img/logo_solo.svg" th:href="@{/img/logo_solo.svg}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Convite de turma - Mente em Foco</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+<link rel="stylesheet" th:href="@{/css/usabilidade.css}">
+</head>
+<body>
+    <main class="login-container">
+        <h1>Convite de turma</h1>
+        <p th:text="${mensagem}"></p>
+        <a class="btn btn-primary" th:href="@{${destino}}">Continuar</a>
+    </main>
+</body>
+</html>
